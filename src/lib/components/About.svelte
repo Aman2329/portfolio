@@ -32,13 +32,13 @@
   
   <div class="relative max-w-7xl mx-auto">
     <!-- Section Header -->
-    <div class="text-center mb-20 {visible ? 'animate-fadeInUp' : 'opacity-0'}">
-      <h2 class="text-5xl md:text-7xl font-black mb-6">
+    <div class="text-center mb-12 sm:mb-16 md:mb-20 {visible ? 'animate-fadeInUp' : 'opacity-0'}">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-black mb-6">
         <span class="text-white">About</span>
         <span class="text-gradient"> Me</span>
       </h2>
-      <div class="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto mb-8 rounded-full"></div>
-      <p class="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+      <div class="w-16 sm:w-20 md:w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto mb-6 sm:mb-8 rounded-full"></div>
+      <p class="text-base sm:text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed px-4">
         A passionate developer with a strong foundation in computer science, dedicated to creating 
         <span class="text-gradient font-semibold">innovative digital solutions</span> that push the boundaries of technology.
       </p>

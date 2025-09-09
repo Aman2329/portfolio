@@ -48,16 +48,16 @@
       
       <!-- Main Title with 3D Effect -->
       <div class="space-y-4">
-        <h1 class="text-6xl md:text-8xl font-black leading-tight">
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-black leading-tight">
           <span class="block text-white mb-2">Hi, I'm</span>
           <span class="block text-gradient glow-effect">Aman Kumar</span>
         </h1>
         
         <div class="relative">
-          <h2 class="text-2xl md:text-4xl font-light text-blue-300 mb-2">
+          <h2 class="text-lg sm:text-xl md:text-2xl lg:text-4xl font-light text-blue-300 mb-2">
             Full-Stack Developer
           </h2>
-          <div class="text-lg md:text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+          <div class="text-base sm:text-lg md:text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed px-4">
             Passionate developer eager to leverage cutting-edge technologies and create 
             <span class="text-gradient font-semibold">innovative solutions</span> 
             that shape the future of digital experiences.
@@ -83,10 +83,10 @@
       </div>
       
       <!-- Enhanced Contact Links with 3D Cards -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-16 max-w-4xl mx-auto">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-12 max-w-4xl mx-auto px-4">
         <a 
           href="tel:+917979971209" 
-          class="glass-card card-3d p-6 group hover:scale-105 transition-all duration-500"
+          class="glass-card card-3d p-4 sm:p-6 group hover:scale-105 transition-all duration-500"
         >
           <div class="flex flex-col items-center space-y-3">
             <div class="w-12 h-12 rounded-full bg-gradient-to-r from-green-400 to-blue-500 flex items-center justify-center glow-effect">
